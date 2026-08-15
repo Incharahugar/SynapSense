@@ -1,0 +1,6 @@
+{
+  "name": "SnapSense Clinical Interface",
+  "description": "Unified Patient Timeline and Neurological Observation Platform with Role-Based Access, 9 Specialized Neuro Modules, and Real-time Camera Monitoring.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
